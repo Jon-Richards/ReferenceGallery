@@ -1,3 +1,10 @@
+---
+title: Task Management Workflow
+scope: Entire repository
+purpose: Guides commit message conventions, testing requirements, and multi-step task structures
+audience: Agents, developers, and release managers coordinating work
+---
+
 # Task Management Workflow Guide
 
 This guide helps agents (and humans) structure multi-step tasks in the ReferenceGallery project.

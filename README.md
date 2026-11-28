@@ -43,3 +43,28 @@ The server side application is built in .Net 10.
 
 SQLite was chosen as a persistent storage solution for its simplicity and
 portability.
+
+## Development
+
+### Contributing Code
+
+This project uses **Copilot Agent Skills** to guide code style and workflows. All contributors—human and AI—should follow these standards:
+
+- **Code Conventions**: See [.agents/](./agents/) for language-specific and project-wide conventions
+  - [Overall Code Conventions](./.agents/overall-code-conventions.md) — applies to all code
+  - [C#/.NET Conventions](./.agents/csharp-dotnet-conventions.md) — backend (`server/`)
+  - [TypeScript/Angular Conventions](./.agents/typescript-angular-conventions.md) — frontend (`client/`)
+
+- **Workflow Guide**: See [Task Management Workflow](./.agents/task-management-workflow.md) for:
+  - Commit message format (`area: Description`)
+  - Testing requirements before commit
+  - How to structure multi-step tasks
+
+### Pre-commit Checks
+
+The project uses pre-commit hooks to enforce standards automatically:
+- `dotnet build` and `dotnet test` on C# changes
+- `npm run test` on TypeScript/JavaScript changes
+- Linting checks on file changes
+
+See [.pre-commit-config.yaml](./.pre-commit-config.yaml) for details.

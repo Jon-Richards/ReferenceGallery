@@ -1,3 +1,10 @@
+---
+title: TypeScript/Angular Conventions
+scope: "client/ — Frontend Angular application"
+purpose: Defines client-side code style, formatting, TypeScript configuration, and Angular patterns
+audience: Frontend agents and developers working on the Angular client
+---
+
 # TypeScript/Angular Conventions
 
 ## Scope

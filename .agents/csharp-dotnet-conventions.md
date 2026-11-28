@@ -1,3 +1,10 @@
+---
+title: C#/.NET Conventions
+scope: "server/ — Backend .NET application"
+purpose: Defines server-side code style, formatting, file size limits, and .NET-specific patterns
+audience: Backend agents and developers working on the .NET solution
+---
+
 # C#/.NET Conventions
 
 ## Scope

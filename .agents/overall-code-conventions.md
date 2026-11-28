@@ -1,3 +1,10 @@
+---
+title: Overall Code Conventions
+scope: Entire repository
+purpose: Defines complexity, SOLID principles, naming, and documentation standards
+audience: Agents, developers, and code reviewers across all areas
+---
+
 # Overall Code Conventions
 
 ## Scope
