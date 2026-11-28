@@ -129,7 +129,7 @@ validate only the configured username and password.
 
 ### Phase 3: Implement the login page
 
-**Status: Not started**
+**Status: Complete**
 
 **Commit checkpoint:** `server: Simplify login for a single username.`
 
