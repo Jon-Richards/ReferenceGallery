@@ -89,7 +89,8 @@
         var formReturnUrl = HttpContext.Request.Form["ReturnUrl"].FirstOrDefault();
         var queryReturnUrl = HttpContext.Request.Query["returnUrl"].FirstOrDefault()
             ?? HttpContext.Request.Query["ReturnUrl"].FirstOrDefault();
-        var destination = GetValidatedLocalUrl(formReturnUrl ?? queryReturnUrl ?? ReturnUrl);
+        var destination = FixedAccountCredentialValidator.GetValidatedLocalUrl(
+            formReturnUrl ?? queryReturnUrl ?? ReturnUrl);
         HttpContext.Response.Redirect(destination);
     }
 
@@ -98,25 +99,6 @@
         return HttpContext.Request.Query["returnUrl"].FirstOrDefault()
             ?? HttpContext.Request.Query["ReturnUrl"].FirstOrDefault()
             ?? ReturnUrl;
-    }
-
-    private string GetValidatedLocalUrl(string? returnUrl)
-    {
-        if (string.IsNullOrWhiteSpace(returnUrl))
-        {
-            return "/";
-        }
-
-        if (!returnUrl.StartsWith("/", StringComparison.Ordinal)
-            || returnUrl.StartsWith("//", StringComparison.Ordinal)
-            || returnUrl.Contains("\\", StringComparison.Ordinal)
-            || returnUrl.Contains("\r", StringComparison.Ordinal)
-            || returnUrl.Contains("\n", StringComparison.Ordinal))
-        {
-            return "/";
-        }
-
-        return returnUrl;
     }
 
     private sealed class InputModel

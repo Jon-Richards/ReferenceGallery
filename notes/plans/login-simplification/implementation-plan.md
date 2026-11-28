@@ -236,7 +236,7 @@ registration is required.
 
 ### Phase 7: Add authentication tests
 
-**Status: Not started**
+**Status: Complete**
 
 **Commit checkpoint:** `server: Test fixed-account authentication.`
 

@@ -50,6 +50,25 @@ public sealed class FixedAccountCredentialValidator
         return credentialsMatch;
     }
 
+    public static string GetValidatedLocalUrl(string? returnUrl)
+    {
+        if (string.IsNullOrWhiteSpace(returnUrl))
+        {
+            return "/";
+        }
+
+        if (!returnUrl.StartsWith("/", StringComparison.Ordinal)
+            || returnUrl.StartsWith("//", StringComparison.Ordinal)
+            || returnUrl.Contains("\\", StringComparison.Ordinal)
+            || returnUrl.Contains("\r", StringComparison.Ordinal)
+            || returnUrl.Contains("\n", StringComparison.Ordinal))
+        {
+            return "/";
+        }
+
+        return returnUrl;
+    }
+
     private static bool FixedTimeEquals(string? configuredValue, string? suppliedValue)
     {
         var configuredHash = SHA256.HashData(
