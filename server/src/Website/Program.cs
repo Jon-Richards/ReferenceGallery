@@ -1,11 +1,34 @@
 using Microsoft.AspNetCore.Components.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
+using Website.Authentication;
 using Website.Components;
 using Website.Components.Account;
 using Website.Data;
 
 var builder = WebApplication.CreateBuilder(args);
+
+var envFilePath = Path.Combine(builder.Environment.ContentRootPath, ".env");
+if (File.Exists(envFilePath))
+{
+    DotNetEnv.Env.Load(
+        envFilePath,
+        new DotNetEnv.LoadOptions(
+            setEnvVars: true,
+            clobberExistingVars: false,
+            onlyExactPath: true));
+}
+
+builder.Configuration.AddEnvironmentVariables();
+
+var fixedAccount = FixedAccountCredentialValidator.ValidateConfiguration(
+    builder.Configuration);
+builder.Services.AddSingleton(fixedAccount);
+builder.Services.Configure<SingleUserOptions>(options =>
+{
+    options.Username = fixedAccount.Username;
+    options.Password = fixedAccount.Password;
+});
 
 // Add services to the container.
 builder.Services.AddRazorComponents()

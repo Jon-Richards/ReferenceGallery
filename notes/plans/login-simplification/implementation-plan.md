@@ -75,7 +75,7 @@ small phases may be committed together only when they are closely coupled.
 
 ### Phase 1: Add a fixed-account configuration model
 
-**Status: Not started**
+**Status: Complete**
 
 **Commit checkpoint:** `server: Add fixed-account configuration.`
 
