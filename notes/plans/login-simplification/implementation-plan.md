@@ -97,7 +97,7 @@ username or password.
 
 ### Phase 2: Replace Identity authentication
 
-**Status: Not started**
+**Status: Complete**
 
 **Commit checkpoint:** `server: Replace Identity authentication with cookies.`
 
