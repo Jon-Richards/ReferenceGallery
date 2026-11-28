@@ -154,7 +154,7 @@ markup or logs.
 
 ### Phase 4: Protect application pages
 
-**Status: Not started**
+**Status: Complete**
 
 **Commit checkpoint:** `server: Require login for application pages.`
 
