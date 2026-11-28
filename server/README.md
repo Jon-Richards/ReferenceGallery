@@ -1,20 +1,19 @@
 # ReferenceGallery Server
 
 A Blazor Web App built with .NET 10, featuring Interactive Server rendering and
-local user authentication via ASP.NET Core Identity with support for passkeys.
+a fixed single-account login backed by a secure ASP.NET Core authentication
+cookie.
 
 ## Project Structure
 
 * `src/Website` — Main Blazor Web App
-  * `Components/` — Razor components for pages, layouts, and account management
-    * `Account/` — Authentication and identity management components (login, registration, passkey management, 2FA)
+  * `Components/` — Razor components for pages, layouts, and authentication
+    * `Account/` — Fixed-account login and login redirect components
     * `Layout/` — Main layout, navigation menu, and reconnection modal
     * `Pages/` — Application pages (Auth, Counter, Home, Weather, etc.)
   * `Data/` — Entity Framework Core data access layer
     * `ApplicationDbContext.cs` — Database context
-    * `ApplicationUser.cs` — User model
-    * `Migrations/` — EF Core migrations
-    * `app.db` — SQLite database file
+  * `Authentication/` — Fixed-account configuration and credential validation
   * `Properties/` — Launch settings and configuration
   * `wwwroot/` — Static web assets (CSS, favicon, Bootstrap libraries)
   * `Program.cs` — Application entry point and service configuration
@@ -38,10 +37,19 @@ local user authentication via ASP.NET Core Identity with support for passkeys.
    cd server
    ```
 
-2. **Apply database migrations (if needed):**
+2. **Configure the fixed account:**
+   Copy `.env.example` to `.env` in `src/Website/`:
    ```bash
-   dotnet ef database update --project src/Website
+   cp src/Website/.env.example src/Website/.env
    ```
+   Replace both placeholder values in `src/Website/.env`.
+
+   The server refuses to start when either variable is missing or blank:
+   ```env
+   REFERENCEGALLERY_AUTH_USERNAME=your_username
+   REFERENCEGALLERY_AUTH_PASSWORD=replace_with_a_strong_password
+   ```
+   Process environment variables take precedence over `.env`.
 
 3. **Initialize pre-commit hooks** (one-time setup):
    ```powershell
@@ -58,6 +66,22 @@ local user authentication via ASP.NET Core Identity with support for passkeys.
    ```
 
    The application will be available at `https://localhost:5001`
+
+No database user or account registration is required. The configured username
+and password are the only credentials accepted by the application.
+
+### Deployment Configuration
+
+Place `.env` beside the published application, or provide these process
+environment variables to the server:
+
+```text
+REFERENCEGALLERY_AUTH_USERNAME
+REFERENCEGALLERY_AUTH_PASSWORD
+```
+
+Do not put real credentials in `appsettings.json`. Process environment variables
+take precedence over values loaded from `.env`.
 
 ## Running Tests
 

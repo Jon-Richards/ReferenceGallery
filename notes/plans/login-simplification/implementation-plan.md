@@ -216,7 +216,7 @@ Also update `NavMenu.razor`:
 
 ### Phase 6: Update server startup and docs
 
-**Status: Not started**
+**Status: Complete**
 
 **Commit checkpoint:** `server: Document single-account configuration.`
 
