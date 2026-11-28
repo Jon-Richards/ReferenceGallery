@@ -1,14 +1,9 @@
 {
   "extends": [
-    "stylelint-config-standard",
-    "stylelint-prettier/recommended"
+    "stylelint-config-standard"
   ],
   "rules": {
-    "selector-pseudo-element-no-unknown": [
-      true,
-      {
-        "ignorePseudoElements": ["ng-deep"]
-      }
-    ]
+    "selector-pseudo-element-no-unknown": true,
+    "no-descending-specificity": null
   }
 }

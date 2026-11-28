@@ -70,6 +70,8 @@ The combined lint scripts check both TypeScript and CSS/SCSS. StyleLint is not i
 - Prefer dependency injection and RxJS/async APIs already used in the codebase.
 - Use Angular templates and strict Angular compiler settings already configured in `angular.json` and `tsconfig.json`.
 - Keep Core dependencies below Features and Views: Core should not depend on Features or server code.
+- Never use `::ng-deep` as this breaks component API boundaries.  Always use inputs for passing information from
+  parent to child components.
 
 ## Testing
 
