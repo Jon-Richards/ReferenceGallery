@@ -43,9 +43,13 @@ Use this format:
 Implementation details...
 ```
 
-Place validation and testing at the end of the relevant phase instead of
-unrelated to every phase. Use a dedicated test phase or final validation phase
-when tests require broad integration coverage.
+Place validation and testing at the end of each relevant implementation phase.
+Write or update focused tests alongside the implementation, maintain existing
+tests, and run them before marking the phase complete. Do not defer testing to
+a final phase merely because broad integration coverage is useful. A dedicated
+test or final validation phase may supplement phase-level tests for broad
+integration, end-to-end, deployment, or manual verification, but it must not be
+the only testing performed.
 
 ## Phase Boundaries
 
@@ -70,7 +74,8 @@ Good phase boundaries include:
 5. Route protection or navigation
 6. Removal of superseded code and account flows
 7. Documentation
-8. Focused tests
+8. Focused test or integration coverage when a final cross-cutting verification
+   phase is needed
 9. Final build, test, and manual validation
 
 Do not force phases to match files or commits. A phase may change several
@@ -83,6 +88,8 @@ End each phase with a specific commit checkpoint when the repository guidelines
 require commits at logical increments.
 
 - Write focused tests that cover the behavior introduced by the phase.
+- Maintain existing tests and update any test that is invalidated by the phase.
+- Keep testing in the implementation phase; do not postpone it to a later phase.
 - Run the tests and relevant build/lint checks before marking the phase
   **Complete**.
 - Do not commit a phase until its tests have been written and successfully run.

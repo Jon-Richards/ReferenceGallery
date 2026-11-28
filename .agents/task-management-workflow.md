@@ -25,10 +25,14 @@ agents: Add skills to guide code conventions.
 ## Testing Requirements
 
 **Before committing:**
-1. Write focused tests for new or changed behavior.
-2. Run `dotnet build` and `dotnet test` (server changes)
-3. Run `npm run test -- --run` in `client/` (client changes)
-4. Run `npm run lint` (linting check)
+1. Write focused tests for new or changed behavior in the implementation phase.
+2. Maintain existing tests and update or extend them whenever a phase changes
+   existing behavior or contract.
+3. Do not save testing for a final phase; tests are part of each implementation
+   phase and must run before that phase is marked complete.
+4. Run `dotnet build` and `dotnet test` (server changes)
+5. Run `npm run test -- --run` in `client/` (client changes)
+6. Run `npm run lint` (linting check)
 
 Pre-commit hooks automatically enforce:
 - `dotnet build` for C# files
