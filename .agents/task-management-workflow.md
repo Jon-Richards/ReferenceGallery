@@ -1,0 +1,76 @@
+# Task Management Workflow Guide
+
+This guide helps agents (and humans) structure multi-step tasks in the ReferenceGallery project.
+
+## Commit Message Format
+
+All commits must follow the convention: **`area: Description.`**
+
+**Examples:**
+```
+server: Add user authentication endpoint.
+client: Fix navigation menu styling.
+project: Update TypeScript version to 6.0.
+linting: Forbid ::ng-deep.
+agents: Add skills to guide code conventions.
+```
+
+## Testing Requirements
+
+**Before committing:**
+1. Run `dotnet build` and `dotnet test` (server changes)
+2. Run `npm run test -- --run` in `client/` (client changes)
+3. Run `npm run lint` (linting check)
+
+Pre-commit hooks automatically enforce:
+- `dotnet build` for C# files
+- `dotnet test` for C# files
+- Client tests via `npm run test` for TypeScript/JavaScript files
+
+**Before pushing:**
+- All tests must pass
+- Linting must pass
+- No build errors
+
+## Task Breakdown Structure
+
+For complex tasks, break into subtasks:
+
+```
+Main task: "Adding user authentication"
+├── Setup project structure
+├── Create auth service (server)
+├── Create auth forms (client)
+├── Add authentication middleware
+├── Write tests
+├── Update documentation
+└── Verify end-to-end flow
+```
+
+## Commit Workflow
+
+1. **Plan** — Identify the main task and affected areas
+2. **Implement** — Make focused changes by area (server, client, project)
+3. **Test** — Verify tests pass for changed areas
+4. **Commit** — Use format: `area: description` with proper trailers
+5. **Review** — Check commit history follows conventions
+6. **Push** — Ensure all pre-commit hooks pass
+
+## Co-author Attribution
+
+Include this trailer in commit messages when pairing:
+```
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
+```
+
+## Example Multi-Area Commit Sequence
+
+```
+1. server: Create authentication API endpoint
+2. client: Add login form component
+3. project: Add auth configuration file
+4. client: Wire up login form to API
+5. server: Add password validation
+```
+
+Each commit is focused on one area and can be tested independently.

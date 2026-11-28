@@ -1,0 +1,16 @@
+# Enforce LF line endings for shell scripts
+.husky/* text eol=lf
+*.sh text eol=lf
+
+# Enforce LF for other cross-platform files
+.gitattributes text eol=lf
+.pre-commit-config.yaml text eol=lf
+.editorconfig text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# Enforce LF for source code
+*.ts text eol=lf
+*.js text eol=lf
+*.cs text eol=lf
+*.json text eol=lf

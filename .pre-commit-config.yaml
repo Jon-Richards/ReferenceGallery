@@ -17,3 +17,13 @@ repos:
         pass_filenames: false
         stages: [commit]
         require_serial: true
+
+      - id: client-test
+        name: client test
+        entry: bash -c 'cd client && npm run test -- --run --reporter=verbose'
+        language: system
+        types: [javascript, typescript]
+        pass_filenames: false
+        stages: [commit]
+        require_serial: true
+
