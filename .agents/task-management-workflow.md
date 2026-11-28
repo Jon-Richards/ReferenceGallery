@@ -55,6 +55,11 @@ Main task: "Adding user authentication"
 └── Verify end-to-end flow
 ```
 
+Store implementation plans, change requests, revisions, and task-specific notes
+under `notes/tasks/<task-name>/`. Keep the task folder focused on that task and
+use separate files when implementation phases, change requests, or revisions
+need to remain independently reviewable.
+
 For implementation plans, use the
 [Implementation Plan Phasing skill](./implementation-plan-phasing.md) to turn
 the breakdown into numbered development phases with status annotations,

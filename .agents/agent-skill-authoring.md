@@ -67,7 +67,7 @@ Update both discovery surfaces:
 1. Add a row to the appropriate table in `.agents/README.md`:
 
 ```markdown
-| [Implementation Plan Phasing](./implementation-plan-phasing.md) | Implementation plans | Divide implementation plans into focused, status-tracked development phases with commit checkpoints |
+| [Implementation Plan Phasing](./implementation-plan-phasing.md) | Task plans | Divide implementation plans into focused, status-tracked development phases with commit checkpoints |
 ```
 
 2. Add or update the workflow/conventions summary in the root `README.md`

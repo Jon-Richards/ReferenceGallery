@@ -1,8 +1,8 @@
 ---
 title: Implementation Plan Phasing
-scope: Implementation plans and multi-step development work
-purpose: Divides implementation plans into focused development phases with status annotations and commit checkpoints
-audience: Agents and developers creating implementation plans
+scope: Task implementation plans and multi-step development work
+purpose: Divides task implementation plans into focused development phases with status annotations and commit checkpoints
+audience: Agents and developers creating task plans
 ---
 
 # Implementation Plan Phasing
@@ -12,6 +12,11 @@ audience: Agents and developers creating implementation plans
 Use this skill when converting requirements or an implementation design into a
 Markdown plan that another agent or developer will execute. Organize the work
 into development phases rather than isolated instructions or a broad task list.
+
+Place task documentation in `notes/tasks/<task-name>/`. The task folder may
+contain the implementation plan plus change-request and revision notes. Name
+the implementation plan `implementation-plan.md` unless the repository already
+uses a more specific plan name.
 
 ## Plan Structure
 

@@ -17,7 +17,7 @@ This directory contains workflow guides and conventions for Copilot agents worki
 | Skill | Scope | Purpose |
 |-------|-------|---------|
 | [Task Management Workflow](./task-management-workflow.md) | Entire repository | Commit message conventions, testing requirements, task breakdown structure, and multi-step workflows |
-| [Implementation Plan Phasing](./implementation-plan-phasing.md) | Implementation plans | Divide implementation plans into focused, status-tracked development phases with commit checkpoints |
+| [Implementation Plan Phasing](./implementation-plan-phasing.md) | Task plans | Divide implementation plans into focused, status-tracked development phases with commit checkpoints |
 | [Agent Skill Authoring](./agent-skill-authoring.md) | `.agents/` | Create, index, cross-link, and validate repository agent skills |
 
 ## How Agents Use These Skills
