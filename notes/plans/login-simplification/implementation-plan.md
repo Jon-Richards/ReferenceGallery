@@ -177,7 +177,7 @@ successful authentication.
 
 ### Phase 5: Add logout and remove account flows
 
-**Status: Not started**
+**Status: Complete**
 
 **Commit checkpoint:** `server: Remove account creation and add logout.`
 
