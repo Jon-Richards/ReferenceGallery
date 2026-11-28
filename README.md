@@ -59,6 +59,8 @@ This project uses **Copilot Agent Skills** to guide code style and workflows. Al
   - Commit message format (`area: Description`)
   - Testing requirements before commit
   - How to structure multi-step tasks
+  - [Implementation Plan Phasing](./.agents/implementation-plan-phasing.md) for dividing plans into status-tracked phases with commit checkpoints
+  - [Agent Skill Authoring](./.agents/agent-skill-authoring.md) for adding and indexing repository skills
 
 ### Pre-commit Checks
 

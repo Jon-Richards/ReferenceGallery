@@ -25,9 +25,10 @@ agents: Add skills to guide code conventions.
 ## Testing Requirements
 
 **Before committing:**
-1. Run `dotnet build` and `dotnet test` (server changes)
-2. Run `npm run test -- --run` in `client/` (client changes)
-3. Run `npm run lint` (linting check)
+1. Write focused tests for new or changed behavior.
+2. Run `dotnet build` and `dotnet test` (server changes)
+3. Run `npm run test -- --run` in `client/` (client changes)
+4. Run `npm run lint` (linting check)
 
 Pre-commit hooks automatically enforce:
 - `dotnet build` for C# files
@@ -53,6 +54,11 @@ Main task: "Adding user authentication"
 ├── Update documentation
 └── Verify end-to-end flow
 ```
+
+For implementation plans, use the
+[Implementation Plan Phasing skill](./implementation-plan-phasing.md) to turn
+the breakdown into numbered development phases with status annotations,
+validation requirements, and commit checkpoints.
 
 ## Commit Workflow
 
