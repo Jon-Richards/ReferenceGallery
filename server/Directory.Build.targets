@@ -2,6 +2,6 @@
   <Target Name="CheckSourceLineLimits"
           BeforeTargets="Build"
           Condition="'$(DesignTimeBuild)' != 'true'">
-    <Exec Command="powershell.exe -NoProfile -ExecutionPolicy Bypass -File &quot;$(MSBuildThisFileDirectory)check-source-lines.ps1&quot;" />
+    <Exec Command="bash -c 'bash &quot;$(MSBuildThisFileDirectory)check-source-lines.sh&quot;'" />
   </Target>
 </Project>
