@@ -65,7 +65,7 @@ use separate files when implementation phases, change requests, or revisions
 need to remain independently reviewable.
 
 For implementation plans, use the
-[Implementation Plan Phasing skill](./implementation-plan-phasing.md) to turn
+[Implementation Plan Phasing skill](../implementation-plan-phasing/SKILL.md) to turn
 the breakdown into numbered development phases with status annotations,
 validation requirements, and commit checkpoints.
 

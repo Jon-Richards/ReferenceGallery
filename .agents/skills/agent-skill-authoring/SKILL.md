@@ -15,17 +15,18 @@ actionable.
 
 ## Before Creating a Skill
 
-1. Check `.agents/README.md` and existing skill files for overlapping guidance.
+1. Check `.agents/README.md` and existing skill directories for overlapping guidance.
 2. Search task-management and convention references that may already cover the
    subject.
 3. Define one clear purpose, audience, and scope.
-4. Choose a descriptive lowercase, hyphenated filename ending in `.md`.
+4. Choose a descriptive lowercase, hyphenated skill directory name.
 5. Do not duplicate a skill merely to cover a small variant or edge case.
    Extend the nearest skill unless the subject has a distinct workflow.
 
 ## Skill File Structure
 
-Create the file directly under `.agents/`, not in a nested guide directory.
+Create each skill in `.agents/skills/<skill-name>/SKILL.md`. The directory name
+must use lowercase, hyphenated words and match the skill's purpose.
 
 Use YAML frontmatter exactly at the beginning of the file:
 
@@ -51,10 +52,11 @@ criteria over broad background discussion.
 
 ## Naming
 
-- Use `<topic>-<aspect>.md` names when the topic and aspect are distinct.
-- Use names such as `testing-strategy.md`, `api-error-handling.md`, or
-  `implementation-plan-phasing.md`.
-- Do not use generic names such as `misc.md`, `guide.md`, or `notes.md`.
+- Use `<topic>-<aspect>` directory names when the topic and aspect are distinct.
+- Use names such as `testing-strategy`, `api-error-handling`, or
+  `implementation-plan-phasing`.
+- Use `SKILL.md` as the fixed filename inside the directory.
+- Do not use generic names such as `misc`, `guide`, or `notes`.
 - Do not add numbering unless the repository or workflow requires a fixed order.
 
 ## Register the Skill
@@ -67,7 +69,7 @@ Update both discovery surfaces:
 1. Add a row to the appropriate table in `.agents/README.md`:
 
 ```markdown
-| [Implementation Plan Phasing](./implementation-plan-phasing.md) | Task plans | Divide implementation plans into focused, status-tracked development phases with commit checkpoints |
+| [Implementation Plan Phasing](./skills/implementation-plan-phasing/SKILL.md) | Task plans | Divide implementation plans into focused, status-tracked development phases with commit checkpoints |
 ```
 
 2. Add or update the workflow/conventions summary in the root `README.md`

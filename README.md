@@ -50,17 +50,19 @@ portability.
 
 This project uses **Copilot Agent Skills** to guide code style and workflows. All contributors—human and AI—should follow these standards:
 
-- **Code Conventions**: See [.agents/](./agents/) for language-specific and project-wide conventions
-  - [Overall Code Conventions](./.agents/overall-code-conventions.md) — applies to all code
-  - [C#/.NET Conventions](./.agents/csharp-dotnet-conventions.md) — backend (`server/`)
-  - [TypeScript/Angular Conventions](./.agents/typescript-angular-conventions.md) — frontend (`client/`)
+- **Code Conventions**: See [.agents/skills/](./.agents/skills/) for language-specific and project-wide conventions
+  - [Overall Code Conventions](./.agents/skills/overall-code-conventions/SKILL.md) — applies to all code
+  - [C#/.NET Conventions](./.agents/skills/csharp-dotnet-conventions/SKILL.md) — backend (`server/`)
+  - [TypeScript/Angular Conventions](./.agents/skills/typescript-angular-conventions/SKILL.md) — frontend (`client/`)
 
-- **Workflow Guide**: See [Task Management Workflow](./.agents/task-management-workflow.md) for:
+- **Workflow Guide**: See [Task Management Workflow](./.agents/skills/task-management-workflow/SKILL.md) for:
   - Commit message format (`area: Description`)
   - Testing requirements before commit
   - How to structure multi-step tasks
-  - [Implementation Plan Phasing](./.agents/implementation-plan-phasing.md) for dividing task plans into status-tracked phases with commit checkpoints
-  - [Agent Skill Authoring](./.agents/agent-skill-authoring.md) for adding and indexing repository skills
+  - [Implementation Plan Phasing](./.agents/skills/implementation-plan-phasing/SKILL.md) for dividing task plans into status-tracked phases with commit checkpoints
+  - [Agent Skill Authoring](./.agents/skills/agent-skill-authoring/SKILL.md) for adding and indexing repository skills
+
+The [.agents/README.md](./.agents/README.md) index lists every skill and its scope.
 
 ### Pre-commit Checks
 

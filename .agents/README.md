@@ -1,6 +1,10 @@
 # Copilot Agent Skills
 
-This directory contains workflow guides and conventions for Copilot agents working on the ReferenceGallery project. Each skill documents best practices, standards, and workflows for specific areas.
+This directory contains workflow guides and conventions for Copilot agents working on the ReferenceGallery project.
+
+Each skill is self-contained in `.agents/skills/<skill-name>/SKILL.md`. The
+directory name uses lowercase, hyphenated words and matches the skill's
+purpose. This README is the discovery index for the skill catalog.
 
 ## Available Skills
 
@@ -8,17 +12,17 @@ This directory contains workflow guides and conventions for Copilot agents worki
 
 | Skill | Scope | Purpose |
 |-------|-------|---------|
-| [Overall Code Conventions](./overall-code-conventions.md) | Entire repository | Complexity, SOLID principles, naming, documentation standards that apply across all code |
-| [C#/.NET Conventions](./csharp-dotnet-conventions.md) | `server/` | Server-side code style, formatting, file size limits, and .NET-specific patterns |
-| [TypeScript/Angular Conventions](./typescript-angular-conventions.md) | `client/` | Client-side code style, formatting, TypeScript configuration, and Angular patterns |
+| [Overall Code Conventions](./skills/overall-code-conventions/SKILL.md) | Entire repository | Complexity, SOLID principles, naming, documentation standards that apply across all code |
+| [C#/.NET Conventions](./skills/csharp-dotnet-conventions/SKILL.md) | `server/` | Server-side code style, formatting, file size limits, and .NET-specific patterns |
+| [TypeScript/Angular Conventions](./skills/typescript-angular-conventions/SKILL.md) | `client/` | Client-side code style, formatting, TypeScript configuration, and Angular patterns |
 
 ### Workflow Guides
 
 | Skill | Scope | Purpose |
 |-------|-------|---------|
-| [Task Management Workflow](./task-management-workflow.md) | Entire repository | Commit message conventions, testing requirements, task breakdown structure, and multi-step workflows |
-| [Implementation Plan Phasing](./implementation-plan-phasing.md) | Task plans | Divide implementation plans into focused, status-tracked development phases with commit checkpoints |
-| [Agent Skill Authoring](./agent-skill-authoring.md) | `.agents/` | Create, index, cross-link, and validate repository agent skills |
+| [Task Management Workflow](./skills/task-management-workflow/SKILL.md) | Entire repository | Commit message conventions, testing requirements, task breakdown structure, and multi-step workflows |
+| [Implementation Plan Phasing](./skills/implementation-plan-phasing/SKILL.md) | Task plans | Divide implementation plans into focused, status-tracked development phases with commit checkpoints |
+| [Agent Skill Authoring](./skills/agent-skill-authoring/SKILL.md) | `.agents/` | Create, index, cross-link, and validate repository agent skills |
 
 ## How Agents Use These Skills
 
@@ -40,10 +44,12 @@ These skills document the **shared standards** for this project. When contributi
 
 When creating a new skill:
 
-1. Add a descriptive filename: `<topic>-<aspect>.md` (e.g., `testing-strategy.md`)
+1. Create `.agents/skills/<skill-name>/SKILL.md` using a lowercase, hyphenated
+   directory name
 2. Include YAML frontmatter (see template below)
-3. Add the skill to the table above
-4. Keep the content focused and actionable
+3. Add the skill to the appropriate table above
+4. Link to it from the root README's **Contributing Code** section
+5. Keep the content focused and actionable
 
 ### Frontmatter Template
 
@@ -60,6 +66,6 @@ audience: who should use this (agents, developers, reviewers)
 
 - [Main README](../README.md) — Project overview and architecture
 - [.pre-commit-config.yaml](../.pre-commit-config.yaml) — Automated checks before commit
-- [Task Management Workflow](./task-management-workflow.md) — Detailed commit and testing workflow
-- [Implementation Plan Phasing](./implementation-plan-phasing.md) — Planning implementation work as reviewable phases
-- [Agent Skill Authoring](./agent-skill-authoring.md) — Adding repository agent skills
+- [Task Management Workflow](./skills/task-management-workflow/SKILL.md) — Detailed commit and testing workflow
+- [Implementation Plan Phasing](./skills/implementation-plan-phasing/SKILL.md) — Planning implementation work as reviewable phases
+- [Agent Skill Authoring](./skills/agent-skill-authoring/SKILL.md) — Adding repository agent skills

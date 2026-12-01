@@ -102,7 +102,7 @@ require commits at logical increments.
 - Combine closely coupled phases in one commit only when reviewing or testing
   them separately would provide little value.
 - Do not create empty commits for validation-only work.
-- Follow the repository's [Task Management Workflow](./task-management-workflow.md)
+- Follow the repository's [Task Management Workflow](../task-management-workflow/SKILL.md)
   for testing and co-author requirements.
 
 Example:
